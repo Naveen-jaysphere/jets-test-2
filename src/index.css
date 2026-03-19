@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Pacifico&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #2B525F;
+  --color-accent: #65D6CE;
+  --color-cream: #F1EEE0;
+  --color-soft-teal: #E8F1F2;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-gray-900 antialiased bg-soft-teal/30;
+  }
+}
+
+.font-script {
+  font-family: 'Pacifico', cursive;
+}
